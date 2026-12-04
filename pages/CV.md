@@ -121,6 +121,7 @@ My research focuses on the development and evaluation of computational methods f
 
 #### Ad hoc Reviewer  
 - Elsevier: *[Expert Systems With Applications](https://www.sciencedirect.com/journal/expert-systems-with-applications)*, *[Neurocomputing](https://www.sciencedirect.com/journal/neurocomputing)*, *[Swarm and Evolutionary Computation](https://www.sciencedirect.com/journal/swarm-and-evolutionary-computation/about/aims-and-scope)*, *[Computer Methods and Programs in Biomedicine](https://www.sciencedirect.com/journal/computer-methods-and-programs-in-biomedicine)*
+- Frontiers: [*Frontiers in Bioinformatics*](https://www.frontiersin.org/journals/bioinformatics)
 - IEEE: *[Data Descriptions](https://www.ieee-data.org/)*
 - Oxford University Press: *[Bioinformatics Advances](https://academic.oup.com/bioinformaticsadvances)*
 - Springer Nature: *[BMC Bioinformatics](https://link.springer.com/journal/12859)*
